@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gestoría Lamas - Soluciones rápidas y seguras para trámites vehiculares. Cambio de propietario, alta/baja de placas, descuentos en multas y más.">
+    <title>Gestoría Lamas | Trámites Vehiculares</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="assets/images/logo_lamas.png" alt="Gestoría Lamas" class="logo-img">
+            </a>
+            <a href="#contacto" class="btn-outline">Cotizar Trámite</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Especialistas en Control Vehicular</span>
+                <h1>Soluciones Rápidas y Seguras para tus <span>Trámites Vehiculares</span></h1>
+                <p>Evita filas y complicaciones. Nosotros gestionamos tus placas, cambios de propietario, multas y más con total seguridad.</p>
+                <ul class="hero-list">
+                    <li><i class="fa-solid fa-circle-check"></i> Cambio de Propietario</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Alta y Baja de Placas</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Placas de Otros Estados</li>
+                </ul>
+            </div>
+            <div class="hero-form-wrapper" id="contacto">
+                <div class="hero-form-card">
+                    <h3>Solicita Información</h3>
+                    <p>Déjanos tus datos y un asesor te contactará de inmediato.</p>
+                    <form action="#" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo</label>
+                            <input type="text" id="name" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Teléfono / WhatsApp</label>
+                            <input type="tel" id="phone" placeholder="Tu número" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Servicio de Interés</label>
+                            <select id="service" required>
+                                <option value="">Selecciona un trámite...</option>
+                                <option value="Cambio de propietario">Cambio de Propietario</option>
+                                <option value="Alta y baja de placas">Alta y Baja de Placas</option>
+                                <option value="Actualización de repuve">Actualización de Repuve</option>
+                                <option value="Multas y recargos">Descuento Multas/Recargos</option>
+                                <option value="Recuperación de documentos">Recuperación de Documentos</option>
+                                <option value="Placas otros estados">Placas de Otros Estados</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            <span>Enviar Solicitud</span> <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestros <span>Servicios</span></h2>
+                <p>Gestión vehicular profesional, rápida y garantizada</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-car-side"></i></div>
+                    <h3>Cambio de Propietario</h3>
+                    <p>Actualiza la documentación a tu nombre de manera rápida y sin contratiempos.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-id-card"></i></div>
+                    <h3>Alta y Baja de Placas</h3>
+                    <p>Tramitamos el alta de vehículos nuevos o usados, así como bajas por robo o pérdida.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-earth-americas"></i></div>
+                    <h3>Placas de Otros Estados</h3>
+                    <p>¿Compraste un auto foráneo? Nos encargamos de la regularización y emplacamiento.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Actualización de Repuve</h3>
+                    <p>Asegura que el estatus de tu vehículo esté actualizado en el registro público.</p>
+                </div>
+                <div class="service-card discount-card">
+                    <div class="discount-badge">-50%</div>
+                    <div class="icon-wrapper"><i class="fa-solid fa-tags"></i></div>
+                    <h3>Descuentos en Multas</h3>
+                    <p>Obtén hasta un <strong>50% de descuento</strong> en multas y recargos vehiculares acumulados.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-file-circle-question"></i></div>
+                    <h3>Recuperación de Documentos</h3>
+                    <p>Te ayudamos a recuperar tarjetas de circulación, facturas u otros documentos perdidos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Extravío / Call to Action -->
+    <section class="cta-extravio">
+        <div class="cta-overlay"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>¿Se te extraviaron los documentos?</h2>
+                <p>No te preocupes. <strong>Yo te hago el canje de multas y recargos</strong>, además de apoyarte a reponer todo lo que necesitas para circular de manera legal y tranquila.</p>
+                <a href="https://wa.me/523310906298?text=Hola,%20perdí%20mis%20documentos%20vehiculares%20y%20necesito%20ayuda." target="_blank" class="btn-whatsapp-large">
+                    <i class="fa-brands fa-whatsapp"></i> Hablar con un Asesor Ahora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo footer-logo">
+                    <img src="assets/images/logo_lamas.png" alt="Gestoría Lamas" class="logo-img">
+                </a>
+                <p>Tu aliado de confianza para cualquier trámite vehicular. Ahorra tiempo, evita filas y circula con todos tus papeles en regla.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Servicios</h3>
+                <ul>
+                    <li><a href="#">Cambio de Propietario</a></li>
+                    <li><a href="#">Alta/Baja de Placas</a></li>
+                    <li><a href="#">Descuentos en Multas</a></li>
+                    <li><a href="#">Recuperación de Docs</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contacto</h3>
+                <p><i class="fa-solid fa-phone"></i> 33 1090 6298</p>
+                <p><i class="fa-solid fa-envelope"></i> contacto@gestorialamas.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Guadalajara, Jalisco</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Gestoría Lamas. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/523310906298?text=Hola,%20me%20gustaría%20información%20sobre%20un%20trámite%20vehicular." target="_blank" class="float-whatsapp" aria-label="Contáctanos por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</body>
+</html>
